@@ -2,3 +2,4 @@
 * [Stackoverflow for general questions](http://stackoverflow.com)
 * [Rosettacode ](https://rosettacode.org/wiki/Parsing/RPN_calculator_algorithm#Racket)
 * [Countdown math explained](http://www.daitx.com/2016/05/01/countdown-math/)
+* [More on Reverse Polish Notation](http://www.calculator.org/rpn.aspx)
